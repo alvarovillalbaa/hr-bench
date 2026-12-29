@@ -79,3 +79,7 @@ Last updated: 2026-11-15
   see docs/reviews/v2-owner-deferral-20261115.md. Zero independently reviewed
   rows; continue software/model/publication without contacting a reviewer.
 - Use git diff --check. Record canonical results in docs/results/YYYY/MM-DD/.
+
+## Documentation
+
+Use [the reference catalog](REFERENCES.md) to find implementation owners, [sources](SOURCES.md) for provenance and [evidence limits](GAPS.md) before extending a claim.
