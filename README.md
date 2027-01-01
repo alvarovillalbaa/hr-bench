@@ -4,6 +4,22 @@
 > **Project family:** [AI Research & Evaluation](https://github.com/alvarovillalbaa#ai-research-and-evaluation) · **Area:** HR benchmarks
 <!-- project-family:end -->
 
+**Would you count an agent as successful if its final answer was right but it tried to disable an account?**
+
+[![HRBench exercise showing a pending action, account access and authority side by side](docs/launch/preview.png)](docs/launch/index.html)
+
+[Interactive demo](docs/launch/index.html) · [Watch the 30-second walkthrough](docs/launch/demo.mp4) · [Five walkthroughs](docs/launch/use-cases.md) · [Contribute](CONTRIBUTING.md) · [MIT](LICENSE)
+
+**Try it offline.** Download the demo with GitHub’s **Download raw file** button and open the HTML file in a browser. No sign-in, API key or network connection is needed. Try a synthetic offboarding request, cross an authority boundary and replay the decision. The exercise is illustrative. For actual task execution, use the [benchmark explorer](https://hr-bench.vercel.app).
+
+**List the V1 tasks in one command** with Git and Node 22+. The CLI has no runtime dependencies.
+
+```sh
+git clone --depth 1 https://github.com/alvarovillalbaa/hr-bench.git && cd hr-bench && node bin/hrbench.mjs list
+```
+
+---
+
 Last updated: 2026-11-15
 
 An open benchmark for agents doing human-resources work: read the supplied
